@@ -1,0 +1,5 @@
+{
+  "PartitionKey": "SensitivityLabelTemplate",
+  "RowKey": "1152d052-b70b-4516-95d7-365a68263c95",
+  "JSON": "{\n  \"DisplayName\": \"Confidential\",\n  \"Name\": \"Confidential\",\n  \"Comment\": \"Cool Waters standard label set\",\n  \"Tooltip\": \"Highly sensitive information, for example client, financial or personal data. Share only with the named people who need it.\",\n  \"ContentType\": \"File, Email\",\n  \"Priority\": 2,\n  \"PolicyParams\": {\n    \"Name\": \"Cool Waters standard labels\",\n    \"ExchangeLocation\": \"All\",\n    \"Settings\": [\n      [\n        \"mandatory\",\n        \"true\"\n      ],\n      [\n        \"disablemandatoryinoutlook\",\n        \"true\"\n      ],\n      [\n        \"requiredowngradejustification\",\n        \"false\"\n      ]\n    ]\n  }\n}"
+}

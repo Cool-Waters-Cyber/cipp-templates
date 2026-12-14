@@ -1,0 +1,5 @@
+{
+  "PartitionKey": "SensitivityLabelTemplate",
+  "RowKey": "c244da0e-176a-4898-b285-341dfa879e9c",
+  "JSON": "{\n  \"DisplayName\": \"Public\",\n  \"Name\": \"Public\",\n  \"Comment\": \"Cool Waters standard label set\",\n  \"Tooltip\": \"Information that can be shared with anyone, inside or outside the organisation.\",\n  \"ContentType\": \"File, Email\",\n  \"Priority\": 0,\n  \"PolicyParams\": {\n    \"Name\": \"Cool Waters standard labels\",\n    \"ExchangeLocation\": \"All\",\n    \"Settings\": [\n      [\n        \"mandatory\",\n        \"true\"\n      ],\n      [\n        \"disablemandatoryinoutlook\",\n        \"true\"\n      ],\n      [\n        \"requiredowngradejustification\",\n        \"false\"\n      ]\n    ]\n  }\n}"
+}
