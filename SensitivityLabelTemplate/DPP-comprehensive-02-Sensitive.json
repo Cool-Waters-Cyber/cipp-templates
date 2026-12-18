@@ -1,0 +1,5 @@
+{
+  "PartitionKey": "SensitivityLabelTemplate",
+  "RowKey": "693a2fc6-d26d-4359-88d5-ac4854193f5e",
+  "JSON": "{\n  \"Name\": \"DPP-comprehensive-Sensitive\",\n  \"DisplayName\": \"Sensitive\",\n  \"Tooltip\": \"Internal business information that is not for the public. Our default label. For example: internal memos and newsletters, unreleased marketing material, work in progress, agreed price lists and commercial terms.\",\n  \"Comment\": \"Data Protection and Information Handling Policy v1.0, comprehensive scheme. Deploy order 2 of 4.\",\n  \"ContentType\": \"File, Email\",\n  \"AdvancedSettings\": {\n    \"color\": \"#1F6FB2\"\n  },\n  \"ApplyContentMarkingFooterEnabled\": true,\n  \"ApplyContentMarkingFooterText\": \"Sensitive\",\n  \"ApplyContentMarkingFooterFontSize\": 10,\n  \"ApplyContentMarkingFooterFontColor\": \"#000000\",\n  \"ApplyContentMarkingFooterAlignment\": \"Left\",\n  \"PolicyParams\": {\n    \"Name\": \"Information Labelling Policy\"\n  }\n}\n"
+}

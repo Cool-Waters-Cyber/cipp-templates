@@ -1,0 +1,5 @@
+{
+  "PartitionKey": "SensitivityLabelTemplate",
+  "RowKey": "2fd0879e-e64d-4af4-a153-ced9b56802c2",
+  "JSON": "{\n  \"Name\": \"DPP-comprehensive-Public\",\n  \"DisplayName\": \"Public\",\n  \"Tooltip\": \"Freely available to anyone. For example: our website, marketing brochures, material handed out at events.\",\n  \"Comment\": \"Data Protection and Information Handling Policy v1.0, comprehensive scheme. Deploy order 1 of 4.\",\n  \"ContentType\": \"File, Email\",\n  \"AdvancedSettings\": {\n    \"color\": \"#2E7D32\"\n  },\n  \"PolicyParams\": {\n    \"Name\": \"Information Labelling Policy\",\n    \"Comment\": \"Publishes the labels from the Data Protection and Information Handling Policy v1.0.\",\n    \"ExchangeLocation\": \"All\",\n    \"Settings\": [\n      [\n        \"mandatory\",\n        \"true\"\n      ],\n      [\n        \"requiredowngradejustification\",\n        \"true\"\n      ]\n    ]\n  }\n}\n"
+}

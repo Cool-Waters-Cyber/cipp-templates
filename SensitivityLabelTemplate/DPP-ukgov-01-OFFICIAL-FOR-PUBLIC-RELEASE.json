@@ -1,0 +1,5 @@
+{
+  "PartitionKey": "SensitivityLabelTemplate",
+  "RowKey": "12d66d6f-803c-4a5d-b89e-16e9b2b86ff3",
+  "JSON": "{\n  \"Name\": \"DPP-ukgov-OFFICIAL-FORPUBLICRELEASE\",\n  \"DisplayName\": \"OFFICIAL - FOR PUBLIC RELEASE\",\n  \"Tooltip\": \"OFFICIAL information approved for publication, such as our website and marketing material. Can be shared with anyone.\",\n  \"Comment\": \"Data Protection and Information Handling Policy v1.0, ukgov scheme. Deploy order 1 of 9.\",\n  \"ContentType\": \"File, Email\",\n  \"AdvancedSettings\": {\n    \"color\": \"#2E7D32\"\n  },\n  \"PolicyParams\": {\n    \"Name\": \"Information Labelling Policy\",\n    \"Comment\": \"Publishes the labels from the Data Protection and Information Handling Policy v1.0.\",\n    \"ExchangeLocation\": \"All\",\n    \"Settings\": [\n      [\n        \"mandatory\",\n        \"true\"\n      ],\n      [\n        \"requiredowngradejustification\",\n        \"true\"\n      ]\n    ]\n  }\n}\n"
+}
